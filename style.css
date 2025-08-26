@@ -1,0 +1,164 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: lightgreen;
+}
+
+nav ul li {
+    list-style: none;
+    margin-right: 20px;
+    display: inline-block;
+
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: brown;
+}
+#Hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    gap: 50px;
+}
+
+.text{
+    height: 300px;
+    width: 300px;
+    border-radius: 300%;
+    margin-top: 50px;
+}
+
+.intro{
+    font-size: 45px;
+
+}
+
+.btn{
+    background-color: aquamarine;
+    padding: 10px 25px;
+    border-radius: 30px;
+}
+
+#about{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+    gap: 5px;
+    background-color: aquamarine;
+}
+
+.rage{
+   height: 300px;
+   width: 300px;
+   border-radius: 10px;
+}
+
+.create{
+    
+    height: 300px;
+    width: 300px;
+    background-color: bisque;
+    border-radius: 30px;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.create a{
+    text-decoration: none;
+}
+
+.make{
+    
+    height: 300px;
+    width: 300px;
+    background-color: aquamarine;
+    border-radius: 30px;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.make a{
+    text-decoration: none;
+}
+
+.stay{
+    
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    border-radius: 30px;
+    align-content: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.stay a{
+    text-decoration: none;
+}
+
+.magic{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: space-around;
+    align-items: center;
+    gap: 80px;
+    padding: 50px;
+    
+}
+
+.edit{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+}
+
+.classic{
+    display: flex;
+    gap: 50px;
+}
+
+.text{
+    text-align: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 200px;
+}
+input{
+    width: 300px;
+    border-radius: 8px;
+    padding: 10px;
+    gap: 10px;
+    border: 2px solid grey;
+    background: transparent;
+}
+
+button{
+    width: 100px;
+}
+
+#Myskills{
+    display: flex;
+    gap: 300px;
+    
+    
+}
+
+.shake{
+    
+
+}
